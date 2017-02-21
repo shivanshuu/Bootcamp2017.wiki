@@ -1,3 +1,3 @@
-Welcome to the Bootcamp2017 wiki!
+Welcome to the Azure Bootcamp 2017 wiki!
 
-1) 
+1) [Agile Continuous Delivery Lab](https://microsoft.sharepoint.com/sites/Infopedia_G01KC/KCDOCs/Forms/SMSG%20KM%20Document%20Set/docsethomepage.aspx?ID=22115&FolderCTID=0x0120D520000E4CB7077FEE4FF7AE86D4A500EEC7800100F14E720AC073BC4B9BD4D528DEAE622B0029982E52A8509C48AD03A8900504DD63&List=b3bc04a5-d503-43b1-b98c-a8cf663329d9&RootFolder=%2Fsites%2FInfopedia%5FG01KC%2FKCDOCs%2FFY17%20February%202017%20CE%20Hackathon%20Guides&RecSrc=%2Fsites%2FInfopedia%5FG01KC%2FKCDOCs%2FFY17%20February%202017%20CE%20Hackathon%20Guides#)
